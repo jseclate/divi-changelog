@@ -3,6 +3,129 @@
   "source": "https://www.elegantthemes.com/api/changelog/divi-5.txt",
   "releases": [
     {
+      "version": "5.20.1",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "type": "bug",
+          "text": "Fixed parallax background images leaving a gap behind transparent headers after refreshing the page."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Theme Customizer’s Background Color slider so it shows a usable gradient when black is selected."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed blog and archive listings showing body images from password-protected posts before the password was entered."
+        },
+        {
+          "type": "feature",
+          "text": "Added defensive checks so Theme Builder title synchronization only updates layouts the user can edit."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue that allowed users to load builder content from posts they did not have permission to edit."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue that allowed public search requests to disable pagination or request an excessive number of results per page."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a permissions issue that could allow library thumbnail uploads without media upload permission."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a Divi 5 export permission issue that could expose canvas content from posts the user could not edit."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed anchor scrolling with responsive Theme Builder headers that hide sticky sections."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Heading presets retaining a custom hover line height after reset."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed editable Component rows and their contents reverting after saving and reloading the Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue where a responsive refresh could close an open Dropdown module."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed page parallax affecting a Theme Builder footer background."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Post Filter category filtering with Or relation when the Price Range control remained at its full range."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a missing permission check when creating WPML translations of Divi Library layouts."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue that allowed users to access custom-field metadata for posts they did not have permission to edit."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Theme Builder duplication and library exports allowing access to posts the current user could not edit."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed unauthorized access to post content and layout-preview data through Divi Layout block requests."
+        },
+        {
+          "type": "improvement",
+          "text": "Improved escaping of plugin update version text in the shared legacy compatibility component."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed custom CSS layering for sticky Theme Builder headers so page content can scroll over a pinned hero while navigation stays on top."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing or incorrect frontend styles when automatic excerpts or Loop Builder excerpts were generated before the page finished rendering."
+        },
+        {
+          "type": "feature",
+          "text": "Added Toggle Mode, Add Mode, and Remove Mode actions so Divi interactions can switch variable modes on target modules."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing gradient images and translucent backgrounds on older iPads."
+        },
+        {
+          "type": "improvement",
+          "text": "Reduced unnecessary role checks when logged-out visitors view Theme Builder layouts."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an empty structure picker on Phone Wide and other responsive previews for regular Flex Sections."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed variable-picker keyboard shortcuts in Grid Offset Rules."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an unnecessary full-cache purge when opening Add Page or saving a draft."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an error that prevented pages with Divi 5 modules from loading when Widget Options was active."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Woo Product Tabs rendering empty in some situations."
+        }
+      ],
+      "files": []
+    },
+    {
       "version": "5.20.0",
       "date": "2026-12-03",
       "items": [
