@@ -3,6 +3,817 @@
   "source": "https://www.elegantthemes.com/api/changelog/divi-5.txt",
   "releases": [
     {
+      "version": "5.21.0",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "type": "bug",
+          "text": "Fixed an issue where an Image module disappeared on smaller screens after a larger breakpoint was disabled."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed global canvases missing on singular pages with content and a Theme Builder custom body."
+        },
+        {
+          "type": "improvement",
+          "text": "Hardened Divi 5 security by removing stored Elegant Themes usernames and API keys from browser-visible data, switching Divi AI to per-user authentication, and handling premade layout downloads server-side."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the PHP API documentation link and prevented publishing bundles missing the PHP overview."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed false missing-text-domain reports for changed multiline translation calls whose domain remained in unchanged diff context."
+        },
+        {
+          "type": "feature",
+          "text": "Added a public API for third-party developers to ship default AI Agent rules with their plugins, including source labels and per-extension on/off controls."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed unnecessary CSS when re-entering the default size or letter spacing for a Blurb title."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed overlapping text when font size is increased while line height is left at the default."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Post Content backgrounds being hidden behind Theme Builder placeholders and default native sections on the frontend."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed tooltip text wrapping to the width of animated parent Icons."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed nested tooltip width and alignment during parent animations while preserving readable wrapping and custom sizing."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Countdown Timer labels remaining in English when the site language was French (Canada)."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing option group preset support for Timeline configuration and non-text Timeline elements."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed ACF repeater Color Picker values not applying to background and text colors in Loop Builder and the saved frontend."
+        },
+        {
+          "type": "feature",
+          "text": "Added source breakpoint indicators to responsive values in the Inspector."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Frontend Preview to display unsaved changes to appended canvases."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed custom attributes from the default Attributes preset being omitted on the frontend."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Person module ignoring Flexbox Align Items settings."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a permissions issue that could allow unauthorized library thumbnail uploads and featured-image changes."
+        },
+        {
+          "type": "feature",
+          "text": "Added separate Logo Image design controls to the Hero module."
+        },
+        {
+          "type": "feature",
+          "text": "Added composable Bar preset controls while preserving existing fill colors, custom attributes and portable preset settings."
+        },
+        {
+          "type": "feature",
+          "text": "Added positional Flex loop layouts and inner-grid child ordering, and fixed preset and responsive layout handling for looped results."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Row Alignment affecting rows inside Flex layouts, including alignment supplied by presets."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed remote image fetching during legacy layout exports in Divi 5 to prevent requests to private network destinations."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Divi AI image uploads allowing users without media-upload permission to add images to the Media Library."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed unsafe server-side image requests when resizing legacy shortcode images."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed attachment requests returning records the current user is not permitted to read."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed false save failures when Divi 5 sanitized legacy dynamic content and preserved subsequent saves."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Woo Cart Products displaying retail prices for customers eligible for wholesale pricing."
+        },
+        {
+          "type": "feature",
+          "text": "Added Copy Attributes to Command Center for single-module selections."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed true-parallax background images jumping when a page loaded."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed stale mouse-hover highlights during keyboard navigation and outside-click dismissal in Visual Builder dropdowns."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed dynamic product titles displaying incorrectly after a Shop Manager duplicated a WooCommerce product."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed wireframe layouts to respect container Grid and Flex structure, spacing and item placement while keeping module headers compact and stable."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed unnecessary Menu link content wrappers in the Visual Builder when no background layers were configured."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed broken resizing and docking controls in the Visual Builder’s browser backup prompt."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Text module editing and duplicate toolbars in the Divi Layout block when ACF Pro fields are active."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed off-canvas saves overwriting the main page content when saving without switching back to the main canvas."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Divi 5 module font-weight defaults to follow their Theme Customizer settings."
+        },
+        {
+          "type": "improvement",
+          "text": "Smoothed scroll-driven translations on supported devices, including iPhone."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an iPhone flicker at the end of horizontal Button slide animations."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue where the Visual Builder Pages panel could remain empty on sites with thousands of Divi Builder–enabled posts because the Page Manager endpoint exhausted PHP memory."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Code modules switching away from the code editor and stripping authored literal tags when text variables were used."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed unauthorized access to protected post content through the Divi Library."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed WooCommerce description and tabs modules displaying protected product content to visitors without access."
+        },
+        {
+          "type": "feature",
+          "text": "Added dynamic content support to Audio and Video source fields, including ACF oEmbed video URLs."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed migrated Components retaining an outdated builder version after Visual Builder load and export."
+        },
+        {
+          "type": "feature",
+          "text": "Added options to start Accordions with all items closed and let visitors close the open item."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the first saved post image failing to display when used as dynamic content in a loop."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed stale widgets remaining in the Visual Builder after switching a Sidebar module to an empty widget area."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed search and cart icons wrapping away from inline-centered Menu logos with percentage sizing on desktop."
+        },
+        {
+          "type": "improvement",
+          "text": "Not applicable — documentation-only companion. The customer-facing changelog is in the main fix PR."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed row alignment and sizing in imported Divi layouts, including layouts exported before Divi 5.8.1."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed alignment in imported Divi layouts and restored working Row Alignment overrides."
+        },
+        {
+          "type": "improvement",
+          "text": "Improved CSS cache storage efficiency by sharing eligible ordinary-post assets across matching default or Theme Builder templates while preserving global-variable styles, critical delivery and page-specific template backgrounds."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed redundant post-owned template CSS for supported global-color, text-only title and native image-background cases."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed shared CSS revisions accumulating after repeated template style changes."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a security issue that allowed unauthorized library conversions to publish or reassign posts and reset existing post fields."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a layout change in an unrelated Group Carousel when a Post Filter updates another carousel."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue where UTM Tracker for Gravity Forms could replace a page’s title and excerpt in the Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed layout imports replacing different incoming Component content with an existing same-titled Component."
+        },
+        {
+          "type": "improvement",
+          "text": "Prevented saved Components from inserting Post Content into regular pages through Add From Library."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed custom CSS assigned to disabled breakpoints applying in the Visual Builder and on the front end."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue where Component Slots could be saved to the Divi Library and inserted on their own outside their Component."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Library items added to a Component Slot also appearing in other instances of the Component."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed width and alignment settings for the Next, Previous, and Save & Continue buttons in the Gravity Form module."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the hover border on Visual Builder color fields."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed blank previews for self-hosted MP4 videos on iOS when no overlay was set."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Menu Text layout gaps with and without parallax, video, mask and pattern backgrounds and aligned their default controls to zero."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed unsaved element preset styles and nested assignments being lost when creating or saving nested option-group presets."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed custom section backgrounds in DiviMenus submenus inside Theme Builder headers."
+        },
+        {
+          "type": "improvement",
+          "text": "Smoothed parallax background scrolling on supported versions of iPhone Safari."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Blog featured images, pagination, and Read More links flashing at screen widths where they were disabled."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed WooCommerce Cart Notice link icons not properly aligning when custom line height is applied to links."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Woo Notice Title Text link styles applying to action buttons such as View Cart."
+        },
+        {
+          "type": "feature",
+          "text": "Added arrow and dot color controls to Gallery’s Slider layout."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Component Save after duplicating a Column in Elements."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Button styles when editing Library Components."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing editing controls in Gutenberg's Divi Layout block when Divi Post Type Integration was disabled for Posts."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Blog module showing its Read More link when Content Length was set to Show Content."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed duplicate Blurb icons when normal and hover icons differ."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Divi Dashboard badge losing its background on hover in the Modern admin scheme."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Quick Sites retry handling when a premade page download fails."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a shared AJAX export permission issue that could include saved canvas content from posts the user could not edit."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Blog Grid so its default layout shows three columns on desktop, two on tablet, and one on phone. The Grid Editor uses the same defaults and restores inheritance when a local column count is reset."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed unsynced Image & Icon settings missing from Blurb Component instances."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a missing Post Type setting in Component instances when it was the only detached Loop field. Reset now disappears when Post Type returns to the inherited value. Instance edits preserve synchronized filters, and module preset edits clear the preset's dependent filters when Post Type changes."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Divi AI Planner losing context from completed earlier turns in the same chat."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed background videos that appeared incorrectly sized when an Accordion item first opened."
+        },
+        {
+          "type": "improvement",
+          "text": "Preserved Text hover translation during Divi 4 migration."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing editable sticky offsets on component instances."
+        },
+        {
+          "type": "feature",
+          "text": "Added container query units to width settings and Global Number Variables."
+        },
+        {
+          "type": "improvement",
+          "text": "Prevented repeated preset CSS when a looped Group applies the same interaction preset."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed long workspace names causing horizontal scrolling in Workspace Settings."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Contact Form field titles displaying raw dynamic-content tokens in the Visual Builder."
+        },
+        {
+          "type": "improvement",
+          "text": "Updated preset regression coverage for independent module styling targets."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed extra scrollbars and flickering near wide header rows in the Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed frontend widths and gutters for Block rows nested in Specialty sections."
+        },
+        {
+          "type": "feature",
+          "text": "Added support for small, large, and dynamic viewport-height units in Divi sizing controls."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed interaction attribute effects so event-handler names and javascript: URLs only run for content authored by users with the unfiltered HTML capability, while custom attribute names keep working."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed text alignment for Buttons with Flex or Grid layouts."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Gutenberg-to-Divi conversion using Block layout defaults for newly created modules."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue where library AJAX requests could bypass disabled Divi library role permissions."
+        },
+        {
+          "type": "improvement",
+          "text": "Updated the D5 Role Editor permission label to Edit Component Items."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Save Theme Options modal button extending past the edge of the dialog."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed saved Divi Library items disappearing from Add From Library when their built-in layout types used capitalized names."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a test that failed when new Divi modules were added."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Woo Checkout shipping totals not refreshing after state changes or toggling a different shipping address, and corrected initially checked shipping-address visibility."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed editing for legacy global elements with an incomplete Component reference."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the selected shipping option appearing unchecked when Woo Checkout Details became sticky."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed imported Fullwidth Portfolio grids so their column count adapts to the container width as it did in Divi 4."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a WooCommerce compatibility error when a template is requested with null arguments."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Default Social Follow icon sizing on WooCommerce pages and in Theme Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a frontend error when a Tabs item used Loop Builder and the query returned no results."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed SVG artwork being covered by background masks, parallax images, or videos."
+        },
+        {
+          "type": "improvement",
+          "text": "Improved navigation between deeply nested modules with a hidden-ancestor menu and an accessible child control in the breadcrumb row."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed image alignment for stacked Person portraits on phones."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed global font-weight variables rendering with a different weight in the Visual Builder than on the frontend."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed hidden sticky Video Module placeholders loading another player after a breakpoint change."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing WooCommerce product brands in Woo Product Meta modules inside Theme Builder templates."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a background video playing twice when its section became sticky."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an empty entry appearing in the Visual Builder canvas list when converting a global canvas to a local canvas."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a save failure on pages containing a Component and a large embedded background image."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed parent menu links in the default Slide-In header so visitors can open the linked page and expand its submenu separately."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing safe font fallbacks when using global font variables."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Theme Customizer heading and body text to use matching fallbacks when the selected webfont is unavailable."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed low-contrast buttons in WooCommerce My Account notices."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Cal.com popups that failed to open when the trigger also had a Divi click interaction."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Woo product images resetting the wrong product when clearing a variation selection in multi-product layouts."
+        },
+        {
+          "type": "feature",
+          "text": "Added support for module settings that show or hide based on live data, such as the contents of a selected form."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue where the active tab could appear empty when a nested loop generated an excerpt containing Tabs."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed inconsistent background image repeat behavior between the Visual Builder and front end when using section or Background option group presets."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed dynamic custom field URLs appearing as embedded previews in Text modules and Link labels."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Divi 5 update availability after changing the update setting in Theme Options on Divi 4."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Stroke Position appearing for text fills where it had no visible effect."
+        },
+        {
+          "type": "feature",
+          "text": "Added previous and next settings controls for Group Carousel slides in the Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed incorrect results in Divi Theme Builder product search loops when FiboSearch replaces the search form."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Read More visibility on tablet and phone in Post Slider and Fullwidth Post Slider."
+        },
+        {
+          "type": "improvement",
+          "text": "Enforced Divi font-management permissions for legacy font uploads and removal."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue that could remove sections when converting Divi 4 pages with whitespace between sections to Divi 5."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed saved layouts appearing blank when reopening Estatik Properties in the Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Slider and Post Slider previews changing slides when title or body text size was edited."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Theme Builder footers appearing beside the Submit button on full-width password-protected pages."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed redundant Countdown Timer updates and improved timer cleanup and accessibility."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed saving edits to preview-autosaved drafts when Classic Editor is enabled."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Specialty section Flex row widths on the frontend."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed overlapping Phone-only sticky sections in Theme Builder Global Headers."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Divi Cloud layouts losing preset styles when imported with Import Presets turned off."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed copying elements on a global canvas replacing its content with the Main canvas layout."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed migrated Text alignment appearing in editable CSS classes."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed inconsistent default text colors on Post Filter Apply and Reset buttons."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the modal size indicator color when editing presets."
+        },
+        {
+          "type": "improvement",
+          "text": "Improved the Notes timeline by compacting assignment and resolution events."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Notes email notifications menu extending over the builder canvas when docked."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Post Content presets opening an empty editor on regular pages and restored preset editing in Theme Builder bodies that already contain Post Content."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed unset nested Flex row gaps so they follow the parent and kept explicitly entered gaps visible and resettable."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Theme Builder bodies accepting duplicate Post Content modules from the Divi Library."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed coupon codes failing in responsive layouts containing multiple Woo Cart Products modules."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed checkout validation error placement and styling in Woo Notice, including stale errors after cart expiry."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Woo Products sorting dropdown showing \"Sort by latest\" for oldest-first products."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the frontend sorting dropdown in the Woo Products module."
+        },
+        {
+          "type": "improvement",
+          "text": "Updated contributor guidance for consistent branch names across Divi repositories."
+        },
+        {
+          "type": "improvement",
+          "text": "Updated Builder 5 contributor guidance for matching companion branch names."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a Toggle preset overriding the icon size set on the module."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed canvas content being overwritten when making a global canvas local from Main Canvas."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Gravity Forms submit buttons not centering when their width was unset."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a gap below the classic fixed header after jumping to an anchor with Smooth Scrolling disabled."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Divi Builder failing to launch from new empty block-editor drafts when WonderBlocks is enabled."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Lottie module's Bounce play mode repeating forever when Loop Animation is turned off."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the placement and saved scope of canvases created in a Theme Builder Header."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed older canvas popups opening together after a Divi update when they used the same Component."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing modified indicators in Sizing groups after editing settings such as Divider Weight."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed inherited Button icons that appeared on hover after icons were disabled in the Divi Theme Customizer."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed hidden validation feedback when a global Link variable could not be saved."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed shared Group Carousel slide presets losing their styles after the first carousel on a page."
+        },
+        {
+          "type": "improvement",
+          "text": "The Interaction Editor and Gradient Picker now remember their sizes."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a fatal error during manual theme downgrades when cleaning up the uploaded theme ZIP."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a fatal error on pages where a Button stored its icon padding as a CSS shorthand string."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Image module Force Fullwidth sizing on the frontend when image optimization plugins added picture wrappers."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed saved canvases disappearing when reopening Theme Builder layouts."
+        },
+        {
+          "type": "feature",
+          "text": "Added separate design options for Contact Form success and error messages."
+        },
+        {
+          "type": "feature",
+          "text": "Added previous and next child navigation to Slider settings in the Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a permission check error in the Post Filter product price range."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Arrow Size default shown for NextGEN ImageBrowser galleries."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed input focus rings on fields in the Theme Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Extend Attributes button covering lower dropdown options."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed deleted background gradients returning when adding a new gradient in the Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed custom Page Settings z-index values not applying to saved pages without a Theme Builder wrapper."
+        },
+        {
+          "type": "improvement",
+          "text": "Corrected German labels for positioning, tables, and Slider items in Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed valid global color references being blocked by dependencies in another variable mode."
+        },
+        {
+          "type": "feature",
+          "text": "Added a Current Category option for related-post loops."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Reset and Extend for Section Divider settings."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Menu Width placeholder to match the rendered width at responsive breakpoints."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Heading Level editing on Heading Components re-added from Divi Library."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed the Woo Checkout Payment module's Link Text color for the Terms and Conditions checkbox link."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed touch swiping on multi-slide Sliders with navigation arrows hidden."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a mobile menu disappearing when its Canvas became sticky."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed WPML-translated global Library content reverting to the original language when its source item was deleted."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed popup buttons that stopped working after the Post Filter refreshed results automatically."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Woo Product Price showing the same price for different products in a loop."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Woo Product Description modules showing outdated descriptions after product updates made outside the WordPress admin, such as through WP-CLI."
+        }
+      ],
+      "files": []
+    },
+    {
       "version": "5.20.1",
       "date": "2026-12-05",
       "items": [
@@ -571,10 +1382,6 @@
         },
         {
           "type": "bug",
-          "text": "Fixed Divi MCP approval workflows failing to resume the original chat task after an approved action completed."
-        },
-        {
-          "type": "bug",
           "text": "Fixed an issue where a saved Essential Grid shortcode could render on the frontend but appear blank in the Visual Builder’s Code Module."
         },
         {
@@ -1000,6 +1807,126 @@
         {
           "type": "feature",
           "text": "Added a Select submenu for Visual Builder elements and fixed missing global variables and colors in Divi blocks that render late on cached pages."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed PHP warnings that could occur when opening the Visual Builder with preloaded spam-provider classes."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed SVG images disappearing in centered Groups when the Image module’s Max Height was set."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Slider buttons with inline styles breaking slide rendering in the Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Number Counters that did not animate when first revealed inside a tab."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed inherited Border values lingering after a nested preset was removed."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed global font variables displaying as raw text when applied through the AI Agent's text-style tool."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing front-end Toggle icons when their color or size used a global variable."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed wide centered inline logos failing to shrink with the fixed navigation header at the default logo-height setting."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed an issue where newly created Divi Library layouts of the Module type did not display an Add Module button in the Divi 5 Visual Builder."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Group Carousel dot position and alignment settings being ignored on responsive frontend views."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Gravity Forms multi-file upload buttons ignoring the module's File Upload Button design settings."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Theme Customizer background attachment resetting from fixed to scroll after activating a child theme."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a security issue where module titles, Tab titles, and global variables could run unsafe code added by users without permission to post HTML."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed settings modal docking in saved workspaces containing missing sidebar rows."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a Visual Builder crash when changing a Post Filter selection."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed positional shortcode arguments being corrupted during migration from Divi 4 to Divi 5, which could hide Jetpack VideoPress videos."
+        },
+        {
+          "type": "improvement",
+          "text": "Improved page rendering performance for global layouts with large Loop Builder results."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed global off-canvas styling and visibility on Theme Builder archives containing third-party shortcodes."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Button icon styling when Interactions revealed a Button hidden through device visibility settings."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Form Notice styling for Woo Checkout Payment error messages."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed scheduled Divi update checks so available updates can reappear after WordPress clears its theme update cache."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Gravity Forms shortcodes in Code modules appearing blank or unstyled in the Visual Builder when conditional logic was enabled."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed missing native custom fields in Loop Builder by adding paginated field selection and search."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed ACF default text not appearing in Divi Dynamic Content when no page-specific value had been saved."
+        },
+        {
+          "type": "feature",
+          "text": "Added an Extend Attributes command for the active module in Command Center."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Divi Overview showing an out-of-date update status after the installed Divi version changed."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed a page-load jump with tall or crowded default fixed desktop headers."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed Group sticky offsets and limits when directly inside a sticky Column."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed unwanted spacing around variation labels and dropdowns in the Woo Product Add to Cart module."
+        },
+        {
+          "type": "bug",
+          "text": "Fixed inconsistent boxed-layout row widths between pages and single projects when using a custom website content width."
         }
       ],
       "files": []
