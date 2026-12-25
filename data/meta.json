@@ -2,18 +2,18 @@
   "sources": {
     "divi-4": {
       "status": "ok",
-      "checkedAt": "2026-12-24T06:16:54+00:00",
-      "lastSuccess": "2026-12-24T06:16:54+00:00",
+      "checkedAt": "2026-12-25T06:16:37+00:00",
+      "lastSuccess": "2026-12-25T06:16:37+00:00",
       "lastError": null,
       "releaseCount": 370
     },
     "divi-5": {
       "status": "ok",
-      "checkedAt": "2026-12-24T06:16:54+00:00",
-      "lastSuccess": "2026-12-24T06:16:54+00:00",
+      "checkedAt": "2026-12-25T06:16:37+00:00",
+      "lastSuccess": "2026-12-25T06:16:37+00:00",
       "lastError": null,
       "releaseCount": 49
     }
   },
-  "lastSync": "2026-12-24T06:16:54+00:00"
+  "lastSync": "2026-12-25T06:16:37+00:00"
 }
